@@ -1,5 +1,9 @@
 ## Data API Standards
 
+* [White House API Standards][whapi]
+
+  These standards are proposed by the White House for their current and future APIs. We should adhere to them as much as possible in order to foster good will and ease of reuse between government entities.
+
 * [Open Data Protocol (OData)][odata]
 
   OData is incredibly comprehensive and is a standard supported by Microsoft, IBM, and the [Open Government Data Initiative (OGDI)][ogdi]. However, it's incredibly complex, and the best tools for working with it are all .NET. Not sure supporting this is feasible/a good idea. Looking at the [examples from Netflix][nf_examples] will give you a good idea of how complex this can be.
@@ -29,3 +33,4 @@
 [soda]: http://dev.socrata.com/consumers/getting-started/
 [soql]: http://dev.socrata.com/docs/queries
 [swagger]: http://swagger.wordnik.com/
+[whapi]: https://github.com/WhiteHouse/api-standards
