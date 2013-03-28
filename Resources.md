@@ -1,3 +1,10 @@
+## REST and HATEOAS
+
+* [Hypertext Application Language](http://stateless.co/hal_specification.html)
+* [The HAL Browser](http://haltalk.herokuapp.com/explorer/browser.html#/)
+* [Why HATEOAS](http://www.slideshare.net/trilancer/why-hateoas-1547275)
+* [From REST to HATEOAS](http://www.smartjava.org/content/presentation-rest-hateoas)
+
 ## Data API Standards
 
 * [White House API Standards][whapi]
