@@ -4,6 +4,7 @@
 * [The HAL Browser](http://haltalk.herokuapp.com/explorer/browser.html#/)
 * [Why HATEOAS](http://www.slideshare.net/trilancer/why-hateoas-1547275)
 * [From REST to HATEOAS](http://www.smartjava.org/content/presentation-rest-hateoas)
+* [The REST Cookbook](http://restcookbook.com/)
 
 ## Data API Standards
 
