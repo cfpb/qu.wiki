@@ -5,6 +5,7 @@
 * [Why HATEOAS](http://www.slideshare.net/trilancer/why-hateoas-1547275)
 * [From REST to HATEOAS](http://www.smartjava.org/content/presentation-rest-hateoas)
 * [The REST Cookbook](http://restcookbook.com/)
+* [The Link HTTP Header](http://tools.ietf.org/html/rfc5988#section-5)
 
 ## Data API Standards
 
