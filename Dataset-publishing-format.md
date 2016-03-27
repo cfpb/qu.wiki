@@ -1,4 +1,4 @@
-The format datasets are published and loaded in is highly influenced by [Google's Dataset Publishing Language](https://developers.google.com/public-data/overview) (DSPL). DSPL uses XML to define a dataset and CSV to hold the data; we instead use JSON and CSV, and we use a subset of the definition that Google does, but otherwise the format is the same. Note that you can include any information inside the dataset definition as long as it is valid JSON. This data could be used later by new features.
+The format datasets are published & loaded in is highly influenced by [Google's Dataset Publishing Language](https://developers.google.com/public-data/overview) (DSPL). DSPL uses XML to define a dataset and CSV to hold the data; we instead use JSON and CSV, and we use a subset of the definition that Google does, but otherwise the format is the same. Note that you can include any information inside the dataset definition as long as it is valid JSON. This data could be used later by new features.
 
 Here is an example, broken up into sections: ([see the full definition](https://github.cfpb.gov/cndreisbach/data-api/blob/master/resources/datasets/census/definition.json))
 
